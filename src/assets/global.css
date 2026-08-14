@@ -1,0 +1,7 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #140d21, #2b173d);
+  color: white;
+}
+#app { min-height: 100vh; }
